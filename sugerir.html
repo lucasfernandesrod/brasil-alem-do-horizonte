@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sugerir destino · Brasil Além do Horizonte</title>
+    <meta name="description" content="Um guia para descobrir praias, natureza e cidades do Brasil.">
+    <link rel="icon" href="assets/icone.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="barra-progresso"></div>
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+        <div class="container nav">
+            <a href="index.html" class="logo">
+                <img src="assets/icone.svg" alt="">
+                <span>Brasil <em>Além do Horizonte</em></span>
+            </a>
+
+            <nav>
+                <ul class="menu">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="destinos.html">Destinos</a></li>
+                    <li><a href="index.html#regioes">Regiões</a></li>
+                    <li><a href="index.html#quiz">Quiz</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li class="so-celular"><a href="sugerir.html">Sugerir destino</a></li>
+                </ul>
+            </nav>
+
+            <form class="busca" autocomplete="off">
+                <input type="search" placeholder="Buscar destino..." aria-label="Buscar destino">
+                <button type="submit" aria-label="Buscar">
+                    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                </button>
+                <ul class="busca-sugestoes"></ul>
+            </form>
+
+            <a href="sugerir.html" class="btn btn-pilula">Sugerir destino</a>
+
+            <button class="btn-menu" type="button" aria-label="Abrir menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- TOPO DA PÁGINA -->
+    <section class="pagina-hero">
+        <img src="imagens/formulário e sobre/bandeira.jpg" alt="Bandeira do Brasil">
+        <div class="container pagina-hero-texto">
+            <span class="escrita">ajude o projeto</span>
+            <h1>Sugira um destino</h1>
+            <p>Conhece um lugar incrível que não está aqui? Conta pra gente.</p>
+        </div>
+        <svg class="hero-borda" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 120 L0 35 L48 47 L68 62 L104 43 L140 54 L188 56 L208 95 L256 84 L276 56 L312 81 L360 41 L408 67 L444 29 L492 69 L512 75 L540 87 L568 85 L616 70 L664 32 L712 46 L748 67 L796 66 L832 84 L868 83 L916 95 L944 57 L972 38 L1000 29 L1028 40 L1048 34 L1084 55 L1120 95 L1140 73 L1188 71 L1236 58 L1284 31 L1304 71 L1352 35 L1388 54 L1408 28 L1440 52 L1440 120 Z"/>
+        </svg>
+    </section>
+
+    <section class="secao secao-colada">
+        <div class="container sugerir">
+            <form class="formulario revelar" id="formSugestao" novalidate>
+                <h2>Envie sua sugestão</h2>
+                <p class="form-desc">Os campos com * são obrigatórios.</p>
+
+                <div class="linha">
+                    <div class="grupo">
+                        <label for="nome">Nome *</label>
+                        <input type="text" id="nome" placeholder="Seu nome">
+                        <small class="erro"></small>
+                    </div>
+                    <div class="grupo">
+                        <label for="email">E-mail *</label>
+                        <input type="email" id="email" placeholder="seuemail@exemplo.com">
+                        <small class="erro"></small>
+                    </div>
+                </div>
+
+                <div class="linha">
+                    <div class="grupo">
+                        <label for="destino">Nome do destino *</label>
+                        <input type="text" id="destino" placeholder="Ex: Jericoacoara">
+                        <small class="erro"></small>
+                    </div>
+                    <div class="grupo">
+                        <label for="estado">Estado *</label>
+                        <select id="estado">
+                            <option value="">Selecione</option>
+                        </select>
+                        <small class="erro"></small>
+                    </div>
+                </div>
+
+                <div class="grupo">
+                    <span class="rotulo">Tipo de lugar *</span>
+                    <div class="opcoes-tipo" id="opcoesTipo"></div>
+                    <small class="erro"></small>
+                </div>
+
+                <div class="grupo">
+                    <label for="descricao">Por que esse lugar merece estar aqui? *</label>
+                    <textarea id="descricao" rows="4" maxlength="300" placeholder="Conte um pouco sobre o destino..."></textarea>
+                    <div class="contador-letras"><small class="erro"></small><span id="letras">0/300</span></div>
+                </div>
+
+                <button type="submit" class="btn btn-destaque btn-largo">Enviar sugestão</button>
+            </form>
+
+            <div class="lista-sugestoes revelar" style="--atraso: 150ms">
+                <div class="lista-topo">
+                    <h2>Sugestões enviadas <span id="totalSugestoes" class="selo">0</span></h2>
+                    <button type="button" class="btn-texto" id="btnLimpar">Limpar tudo</button>
+                </div>
+                <p class="form-desc">Ficam salvas aqui no seu navegador.</p>
+                <div id="sugestoes"></div>
+                <p class="vazio" id="vazio">Nenhuma sugestão ainda. Seja o primeiro!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+        <div class="container footer-conteudo">
+            <div>
+                <a href="index.html" class="logo">
+                    <img src="assets/icone.svg" alt="">
+                    <span>Brasil <em>Além do Horizonte</em></span>
+                </a>
+                <p>Um guia feito para mostrar um pouco da beleza do nosso país.</p>
+            </div>
+            <div class="footer-links">
+                <a href="destinos.html">Destinos</a>
+                <a href="sugerir.html">Sugerir destino</a>
+                <a href="sobre.html">Sobre o projeto</a>
+            </div>
+        </div>
+        <p class="footer-copy">&copy; 2026 · Feito por Lucas Rodrigues Fernandes</p>
+    </footer>
+
+    <button class="btn-topo" type="button" aria-label="Voltar ao topo">↑</button>
+
+    <button class="btn-topo" type="button" aria-label="Voltar ao topo">↑</button>
+
+    <script src="js/dados.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/sugerir.js"></script>
+</body>
+</html>

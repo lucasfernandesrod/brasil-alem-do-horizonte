@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre · Brasil Além do Horizonte</title>
+    <meta name="description" content="Um guia para descobrir praias, natureza e cidades do Brasil.">
+    <link rel="icon" href="assets/icone.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="barra-progresso"></div>
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+        <div class="container nav">
+            <a href="index.html" class="logo">
+                <img src="assets/icone.svg" alt="">
+                <span>Brasil <em>Além do Horizonte</em></span>
+            </a>
+
+            <nav>
+                <ul class="menu">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="destinos.html">Destinos</a></li>
+                    <li><a href="index.html#regioes">Regiões</a></li>
+                    <li><a href="index.html#quiz">Quiz</a></li>
+                    <li><a href="sobre.html" class="ativo">Sobre</a></li>
+                    <li class="so-celular"><a href="sugerir.html">Sugerir destino</a></li>
+                </ul>
+            </nav>
+
+            <form class="busca" autocomplete="off">
+                <input type="search" placeholder="Buscar destino..." aria-label="Buscar destino">
+                <button type="submit" aria-label="Buscar">
+                    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                </button>
+                <ul class="busca-sugestoes"></ul>
+            </form>
+
+            <a href="sugerir.html" class="btn btn-pilula">Sugerir destino</a>
+
+            <button class="btn-menu" type="button" aria-label="Abrir menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- TOPO DA PÁGINA -->
+    <section class="pagina-hero">
+        <img src="imagens/cidades/cidades.png" alt="Cidade brasileira">
+        <div class="container pagina-hero-texto">
+            <span class="escrita">o projeto</span>
+            <h1>Sobre</h1>
+            <p>Por que esse site existe e como ele foi feito.</p>
+        </div>
+        <svg class="hero-borda" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 120 L0 35 L48 47 L68 62 L104 43 L140 54 L188 56 L208 95 L256 84 L276 56 L312 81 L360 41 L408 67 L444 29 L492 69 L512 75 L540 87 L568 85 L616 70 L664 32 L712 46 L748 67 L796 66 L832 84 L868 83 L916 95 L944 57 L972 38 L1000 29 L1028 40 L1048 34 L1084 55 L1120 95 L1140 73 L1188 71 L1236 58 L1284 31 L1304 71 L1352 35 L1388 54 L1408 28 L1440 52 L1440 120 Z"/>
+        </svg>
+    </section>
+
+    <section class="secao secao-colada">
+        <div class="container sobre">
+            <div class="sobre-texto revelar">
+                <span class="sobretitulo">Brasil Além do Horizonte</span>
+                <h2>Um guia para valorizar o nosso país</h2>
+                <p>O Brasil é um país de dimensões continentais, com uma diversidade natural e cultural que poucos lugares no mundo têm. Praias de águas cristalinas, florestas, montanhas, cidades cheias de vida e uma cultura única fazem do Brasil um destino que encanta gente do mundo inteiro.</p>
+                <p>Este projeto reúne alguns dos principais destinos turísticos do país, separados por região e por tipo de viagem. A ideia é que qualquer pessoa consiga explorar, salvar os lugares favoritos e sugerir novos destinos.</p>
+            </div>
+
+            <div class="linha-tempo revelar">
+                <h3>Sobre o meu projeto</h3>
+                <div class="marco">
+                    <span class="marco-ponto">1</span>
+                    <div>
+                        <strong>Como funcionou</strong>
+                        <p>Feito para a disciplina de HTML, CSS e JavaScript do meu curso Técnico em Informática no Grau Técnico. Os temas foram pré definidos pelo instutor, escolhendo o tema que sobrou, que foi Viagens. Tivemos as etapas de pesquisa em relação ao tema, planejamento da estrutura do site e depois codar em si. Elaborei um site com várias páginas em HTML e um formulário simples.</p>
+                    </div>
+                </div>
+                <div class="marco">
+                    <span class="marco-ponto">2</span>
+                    <div>
+                        <strong>Minha evolução</strong>
+                        <p>O site foi feito com HTML, CSS e JavaScript. O site é responsivo, então se adapta a diferentes tamanhos de tela, como celulares, tablets e computadores. E aproveitei para demonstrar e aplicar minha evolução no HTML, e principalmente no Java Script e CSS.</p>
+                    </div>
+
+
+
+            </div>
+
+            <div class="tecnologias revelar">
+                <h3>Feito com</h3>
+                <div class="selos">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span><span>localStorage</span><span>Intersection Observer</span><span>GitHub Pages</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+        <div class="container footer-conteudo">
+            <div>
+                <a href="index.html" class="logo">
+                    <img src="assets/icone.svg" alt="">
+                    <span>Brasil <em>Além do Horizonte</em></span>
+                </a>
+                <p>Um guia feito para mostrar um pouco da beleza do nosso país.</p>
+            </div>
+            <div class="footer-links">
+                <a href="destinos.html">Destinos</a>
+                <a href="sugerir.html">Sugerir destino</a>
+                <a href="sobre.html">Sobre o projeto</a>
+            </div>
+        </div>
+        <p class="footer-copy">&copy; 2026 · Feito por Lucas Rodrigues Fernandes</p>
+    </footer>
+
+    <button class="btn-topo" type="button" aria-label="Voltar ao topo">↑</button>
+
+    <button class="btn-topo" type="button" aria-label="Voltar ao topo">↑</button>
+
+    <script src="js/dados.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

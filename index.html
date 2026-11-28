@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brasil Além do Horizonte</title>
+    <meta name="description" content="Um guia para descobrir praias, natureza e cidades do Brasil.">
+    <link rel="icon" href="assets/icone.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="pagina-inicial">
+
+    <div class="barra-progresso"></div>
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+        <div class="container nav">
+            <a href="index.html" class="logo">
+                <img src="assets/icone.svg" alt="">
+                <span>Brasil <em>Além do Horizonte</em></span>
+            </a>
+
+            <nav>
+                <ul class="menu">
+                    <li><a href="index.html" class="ativo">Início</a></li>
+                    <li><a href="destinos.html">Destinos</a></li>
+                    <li><a href="index.html#regioes">Regiões</a></li>
+                    <li><a href="index.html#quiz">Quiz</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li class="so-celular"><a href="sugerir.html">Sugerir destino</a></li>
+                </ul>
+            </nav>
+
+            <form class="busca" autocomplete="off">
+                <input type="search" placeholder="Buscar destino..." aria-label="Buscar destino">
+                <button type="submit" aria-label="Buscar">
+                    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                </button>
+                <ul class="busca-sugestoes"></ul>
+            </form>
+
+            <a href="sugerir.html" class="btn btn-pilula">Sugerir destino</a>
+
+            <button class="btn-menu" type="button" aria-label="Abrir menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO COM CARROSSEL -->
+    <section class="hero">
+        <div class="hero-slides"></div>
+
+        <!-- painel com borda de pincel, vi em uma referência, achei legal e tentei replicar -->
+        <svg class="hero-pincel" viewBox="0 0 600 800" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 0 L458 0 L463 24 L440 42 L461 60 L499 78 L478 102 L504 142 L481 166 L439 206 L501 224 L475 242 L478 282 L478 306 L495 330 L513 354 L474 384 L442 408 L461 432 L515 450 L510 474 L529 514 L476 554 L460 594 L491 618 L481 642 L512 672 L526 702 L478 732 L443 750 L447 800 L0 800 Z"/>
+        </svg>
+
+        <!-- aviãozinho fazendo a rota pontilhada -->
+        <div class="rota-aviao" aria-hidden="true">
+            <svg viewBox="0 0 520 200"><path d="M10 180 C 120 60, 260 180, 360 90 S 480 20, 510 30"/></svg>
+            <span class="aviao">✈</span>
+        </div>
+
+        <div class="container hero-conteudo">
+            <span class="hero-pre">Bem-vindo ao</span>
+            <h1>
+                <span class="titulo-vazado">Descubra</span>
+                <span class="titulo-cheio">o Brasil</span>
+            </h1>
+            <p class="hero-destino">
+                <span class="ponto"></span>
+                <span id="slideNome"></span>
+            </p>
+            <p class="hero-texto">Praias, florestas, cidades e histórias de norte a sul. Escolha um lugar e comece a sua próxima viagem por aqui.</p>
+            <div class="hero-botoes">
+                <a href="destinos.html" class="btn btn-claro">Explorar destinos</a>
+                <button type="button" class="btn btn-contorno-claro" id="btnVerSlide">Ver este lugar</button>
+            </div>
+        </div>
+
+        <button class="hero-seta anterior" type="button" aria-label="Foto anterior">‹</button>
+        <button class="hero-seta proxima" type="button" aria-label="Próxima foto">›</button>
+
+        <div class="hero-miniaturas"></div>
+        <div class="hero-pontos"></div>
+
+        <div class="redes">
+            <a href="https://www.linkedin.com/in/lucas-fernandes-392570452" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>
+            </a>
+            <a href="https://github.com/lucasfernandesrod" target="_blank" rel="noopener" aria-label="GitHub">
+                <svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>
+            </a>
+        </div>
+
+        <svg class="hero-borda" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 120 L0 35 L48 47 L68 62 L104 43 L140 54 L188 56 L208 95 L256 84 L276 56 L312 81 L360 41 L408 67 L444 29 L492 69 L512 75 L540 87 L568 85 L616 70 L664 32 L712 46 L748 67 L796 66 L832 84 L868 83 L916 95 L944 57 L972 38 L1000 29 L1028 40 L1048 34 L1084 55 L1120 95 L1140 73 L1188 71 L1236 58 L1284 31 L1304 71 L1352 35 L1388 54 L1408 28 L1440 52 L1440 120 Z"/>
+        </svg>
+    </section>
+
+    <!-- BUSCA RÁPIDA  -->
+    <section class="container">
+        <form class="busca-rapida revelar" action="destinos.html">
+            <div class="campo">
+                <label for="rRegiao">Região</label>
+                <select id="rRegiao" name="regiao">
+                    <option value="">Todas as regiões</option>
+                </select>
+            </div>
+            <div class="campo">
+                <label for="rTipo">Tipo de viagem</label>
+                <select id="rTipo" name="tipo">
+                    <option value="">Todos os tipos</option>
+                </select>
+            </div>
+            <div class="campo">
+                <label for="rBusca">Palavra-chave</label>
+                <input type="text" id="rBusca" name="busca" placeholder="Ex: cachoeira, UNESCO...">
+            </div>
+            <button type="submit" class="btn btn-destaque">Buscar</button>
+        </form>
+    </section>
+
+    <!-- NÚMEROS -->
+    <section class="numeros container">
+        <div class="numero revelar"><strong data-contar="5">0</strong><span>regiões</span></div>
+        <div class="numero revelar" style="--atraso: 100ms"><strong data-contar="27">0</strong><span>unidades federativas</span></div>
+        <div class="numero revelar" style="--atraso: 200ms"><strong data-contar="6">0</strong><span>biomas</span></div>
+        <div class="numero revelar" style="--atraso: 300ms"><strong data-contar="7367" data-sufixo=" km">0</strong><span>de litoral</span></div>
+    </section>
+
+    <!-- DESTAQUES -->
+    <section class="secao" id="destaques">
+        <div class="container">
+            <div class="secao-topo revelar">
+                <span class="sobretitulo">Os mais procurados</span>
+                <h2>Destaques do Brasil</h2>
+                <p>Lugares que valem a viagem pelo menos uma vez na vida. Clique em um card para ver mais.</p>
+            </div>
+            <div class="grade-destinos" id="gradeDestaques"></div>
+            <div class="centro">
+                <a href="destinos.html" class="btn btn-destaque">Ver todos os destinos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- REGIÕES -->
+    <section class="secao regioes" id="regioes">
+        <div class="container">
+            <div class="secao-topo revelar">
+                <span class="sobretitulo">Escolha por onde começar</span>
+                <h2>Descubra o Brasil por região</h2>
+            </div>
+
+            <div class="abas revelar" role="tablist"></div>
+
+            <div class="painel-regiao">
+                <div class="painel-info">
+                    <h3 id="regiaoNome"></h3>
+                    <p id="regiaoFrase"></p>
+                    <a href="destinos.html" class="btn btn-claro" id="regiaoLink">Ver destinos da região</a>
+                </div>
+                <div class="painel-lista" id="regiaoLista"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section class="secao quiz" id="quiz">
+        <div class="container quiz-caixa revelar">
+            <div class="quiz-cabecalho">
+                <span class="sobretitulo">Quiz rápido</span>
+                <h2>Qual Brasil combina com você?</h2>
+                <div class="quiz-progresso"><span></span></div>
+            </div>
+
+            <div class="quiz-corpo">
+                <p class="quiz-pergunta"></p>
+                <div class="quiz-opcoes"></div>
+            </div>
+
+            <div class="quiz-resultado">
+                <span class="escrita">Seu destino é...</span>
+                <div class="quiz-card"></div>
+                <button type="button" class="btn btn-contorno" id="quizDeNovo">Fazer de novo</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FRASE -->
+    <section class="frase">
+        <blockquote class="revelar">
+            "O Brasil é um país que se descobre com os olhos, se encanta com o coração e se apaixona para sempre."
+        </blockquote>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+        <div class="container footer-conteudo">
+            <div>
+                <a href="index.html" class="logo">
+                    <img src="assets/icone.svg" alt="">
+                    <span>Brasil <em>Além do Horizonte</em></span>
+                </a>
+                <p>Um guia feito para mostrar um pouco da beleza do nosso país.</p>
+            </div>
+            <div class="footer-links">
+                <a href="destinos.html">Destinos</a>
+                <a href="sugerir.html">Sugerir destino</a>
+                <a href="sobre.html">Sobre o projeto</a>
+            </div>
+        </div>
+        <p class="footer-copy">&copy; 2026 · Feito por Lucas Rodrigues Fernandes</p>
+    </footer>
+
+    <button class="btn-topo" type="button" aria-label="Voltar ao topo">↑</button>
+
+    <script src="js/dados.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/inicio.js"></script>
+</body>
+</html>
