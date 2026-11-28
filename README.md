@@ -1,4 +1,4 @@
-#Brasil Além do Horizonte
+## Brasil Além do Horizonte
 
 Guia interativo de destinos brasileiros, feito com **HTML, CSS e JavaScript puro** (sem frameworks).
 
@@ -7,7 +7,7 @@ Feito para a disciplina de HTML, CSS e JavaScript do meu curso Técnico em Infor
 O site foi feito com HTML, CSS e JavaScript. O site é responsivo, então se adapta a diferentes tamanhos de tela, como celulares, tablets e computadores. E aproveitei para demonstrar e aplicar minha evolução no HTML, e principalmente no Java Script e CSS.
 
 
-🔗 **Acesse:** [link do GitHub Pages]
+**Acesse:** [link do GitHub Pages]
 
 ## O que dá pra fazer no site
 - Passear pelo **carrossel** da página inicial (setas, miniaturas, pontinhos ou arrastando no celular)
