@@ -7,7 +7,7 @@ Feito para a disciplina de HTML, CSS e JavaScript do meu curso Técnico em Infor
 O site foi feito com HTML, CSS e JavaScript. O site é responsivo, então se adapta a diferentes tamanhos de tela, como celulares, tablets e computadores. E aproveitei para demonstrar e aplicar minha evolução no HTML, e principalmente no Java Script e CSS.
 
 
-**Acesse:** [link do GitHub Pages]
+**Acesse:** (https://lucasfernandesrod.github.io/brasil-alem-do-horizonte/)
 
 ## O que dá pra fazer no site
 - Passear pelo **carrossel** da página inicial (setas, miniaturas, pontinhos ou arrastando no celular)
@@ -45,4 +45,4 @@ imagens/          fotos dos destinos
 É só abrir o `index.html` no navegador. Não precisa instalar nada.
 
 ## Autor
-**Lucas Fernandes** · [LinkedIn](https://www.linkedin.com/in/lucas-fernandes-392570452) · [GitHub](https://github.com/lucasfernandesrod)
+**Lucas Fernandes** · [LinkedIn](https://www.linkedin.com/in/lucas-fernandes-392570452) 
