@@ -1,9 +1,11 @@
-# 🌎 Brasil Além do Horizonte
+#Brasil Além do Horizonte
 
 Guia interativo de destinos brasileiros, feito com **HTML, CSS e JavaScript puro** (sem frameworks).
 
-> 📌 Projeto da disciplina de HTML, CSS e JavaScript do curso Técnico em Informática da Grau Técnico (2026).
-> Esta é a versão 2: reformulei o site do zero para praticar mais JavaScript e animações.
+Feito para a disciplina de HTML, CSS e JavaScript do meu curso Técnico em Informática no Grau Técnico. Os temas foram pré definidos pelo instutor, escolhendo o tema que sobrou, que foi Viagens. Tivemos as etapas de pesquisa em relação ao tema, planejamento da estrutura do site e depois codar em si. Elaborei um site com várias páginas em HTML e um formulário simples.
+
+O site foi feito com HTML, CSS e JavaScript. O site é responsivo, então se adapta a diferentes tamanhos de tela, como celulares, tablets e computadores. E aproveitei para demonstrar e aplicar minha evolução no HTML, e principalmente no Java Script e CSS.
+
 
 🔗 **Acesse:** [link do GitHub Pages]
 
@@ -43,4 +45,4 @@ imagens/          fotos dos destinos
 É só abrir o `index.html` no navegador. Não precisa instalar nada.
 
 ## Autor
-**Lucas Rodrigues Fernandes** · [LinkedIn](https://www.linkedin.com/in/lucas-fernandes-392570452) · [GitHub](https://github.com/lucasfernandesrod)
+**Lucas Fernandes** · [LinkedIn](https://www.linkedin.com/in/lucas-fernandes-392570452) · [GitHub](https://github.com/lucasfernandesrod)
