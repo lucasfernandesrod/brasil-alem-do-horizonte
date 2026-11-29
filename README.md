@@ -45,4 +45,4 @@ imagens/          fotos dos destinos
 É só abrir o `index.html` no navegador. Não precisa instalar nada.
 
 ## Autor
-**Lucas Fernandes** · [LinkedIn](https://www.linkedin.com/in/lucas-fernandes-392570452) 
+**Lucas Fernandes** · [LinkedIn]() 
